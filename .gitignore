@@ -7,7 +7,6 @@ ENV/
 .env
 .vscode/
 .idea/
-*.docx
 # Se excluye el docx si el usuario prefiere no subir binarios pesados, 
 # pero en este caso el usuario lo tiene en la carpeta y es parte del proyecto, 
 # así que lo dejaré fuera del ignore a menos que sea muy grande.
